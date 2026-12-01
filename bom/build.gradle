@@ -52,7 +52,7 @@ ext {
     springbootVersion = '3.5.16'
 
     testngVersion = '7.12.0'
-    swaggerVersion = '2.2.55'
+    swaggerVersion = '2.2.56'
     log4jVersion = '2.26.1'
     jacksonjdk8Version = '2.22.4'
     springdocStarterVersion = '2.8.17'
