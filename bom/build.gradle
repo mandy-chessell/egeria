@@ -37,7 +37,7 @@ ext {
     junitVersion = '4.13.2'
     opentest4jVersion = '1.3.0'
     // JUnit Platform ships on its own version line - 1.x tracks jupiter 5.x
-    jwtVersion = '10.10'
+    jwtVersion = '10.11'
     kafkaVersion = '4.4.0'
     lang3Version = '3.21.0'
     logbackVersion = '1.6.6'
