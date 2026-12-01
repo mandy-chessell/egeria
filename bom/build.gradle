@@ -40,7 +40,7 @@ ext {
     jwtVersion = '10.10'
     kafkaVersion = '4.4.0'
     lang3Version = '3.21.0'
-    logbackVersion = '1.6.6'
+    logbackVersion = '1.6.8'
     openlineageVersion = '1.55.0'
     postgresVersion = '42.7.14' // already there
     nettyVersion = '4.2.19.Final'
