@@ -21,7 +21,7 @@
 # Tag 1.24-3.1793588567 (2 Nov 2026): ca-certificates 2026.2.92_v9.0.319-90.3.el9_8 from
 # RHSA-2026:88459, which distrusts the compromised eMudhra CAs (CVE-2026-114406).  RHEL's
 # OpenJDK reads its trust store from ca-certificates, so don't pin anything older than this.
-FROM registry.access.redhat.com/ubi9/openjdk-21@sha256:c8fcb7571677a9f6f1f2f3325c9765103ecc2834ff13ce20eb5ee6d1088f7e12
+FROM registry.access.redhat.com/ubi9/openjdk-21@sha256:dd6e02fb23225cc864dc6acae8a456bcf94432f7583c786c2b6de6fc2b5cab3d
 
 ARG version=6.4-SNAPSHOT
 ARG VCS_REF=unknown
