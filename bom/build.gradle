@@ -43,7 +43,7 @@ ext {
     logbackVersion = '1.6.6'
     openlineageVersion = '1.55.0'
     postgresVersion = '42.7.14' // already there
-    nettyVersion = '4.2.19.Final'
+    nettyVersion = '4.2.21.Final'
     prometheusVersion = '1.17.2'
     jakartaServletVersion = '6.1.0'
     snappyVersion = '1.1.10.12'
